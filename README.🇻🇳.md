@@ -6,23 +6,13 @@
 
 Lập trình viên junior fullstack nhưng tâm huyết từ Việt Nam 🇻🇳
 
-Hiện tại đang học phát triển web, cụ thể hơn là **phát triển phần frontend** sử dụng [**React**](https://react.dev) và [**Solid.js**](https://solidjs.com), **phát triển phần backend** sử dụng [**Express.js**](https://expressjs.com/) và **phát triển fullstack** sử dụng ngôn ngữ TypeScript.
-
-**Hồ sơ cá nhân trên các nền tảng học coding chất lượng nhất:**
-
-- [🏕️ FreeCodeCamp](https://www.freecodecamp.org/thuyencode)
-- [💪 Exercism](https://exercism.org/profiles/thuyencode)
-- ⚔️ _The Odin Project không hỗ trợ hồ sơ cá nhân công khai_
+Bắt đầu quan tâm về công nghệ web từ lần đầu tiếp xúc với máy tính hồi cấp 3. Từ đó bắt đầu tự học và đăng ký theo đuổi ngành kỹ thuật phần mềm cho đến hiện tại.
 
 ## 🧰 Bộ kỹ năng
 
-| [![My Skills](https://go-skill-icons.vercel.app/api/icons?i=linux,git,js,ts,html,css,tailwind,react,solidjs,reactquery,express,drizzle&perline=6)](https://github.com/LelouchFR/skill-icons) |
-| :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: |
-|                                                                                        Hội đại gia 😎                                                                                        |
-
-| [![Incoming](https://go-skill-icons.vercel.app/api/icons?i=elysia,reactrouter,godot,vala,c)](https://github.com/LelouchFR/skill-icons) |
-| :------------------------------------------------------------------------------------------------------------------------------------: |
-|                                                            Sắp nhập hội...                                                             |
+| [![My Skills](https://go-skill-icons.vercel.app/api/icons?i=linux,git,js,ts,html,css,tailwind,react,solidjs,reactquery,express,elysia,drizzle&perline=7)](https://github.com/LelouchFR/skill-icons) |
+| :-: |
+| Hội đại gia 😎 |
 
 ## ⚡ Thông tin thú vị
 
