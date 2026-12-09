@@ -8,4 +8,9 @@ Bản thân là Fullstack Dev, có kinh nghiệm hợp tác và tham gia trong c
 
 ## Công cụ chính
 
-[![Go, PostgreSQL, Linux, Git, Docker, AWS, TypeScript, React, Express](https://go-skill-icons.vercel.app/api/icons?i=go,linux,git,postgresql,rabbitmq,docker,aws,py,ts,react,express&perline=6)](https://github.com/LelouchFR/skill-icons)
+[![Go, Linux, Git, PostgreSQL, RabbitMQ, Docker, AWS, Python, TypeScript, React, Express](https://go-skill-icons.vercel.app/api/icons?i=go,linux,git,postgresql,rabbitmq,docker,aws,py,ts,react,express&perline=6)](https://github.com/LelouchFR/skill-icons)
+
+- **Ngôn ngữ lập trình**: Go, TypeScript, Python
+- **Hạ tầng & DevOps**: Linux, Docker, AWS, Git
+- **Dữ liệu & Truyền tin**: PostgreSQL, RabbitMQ
+- **Framework**: React, Express

@@ -8,4 +8,9 @@ I'm a Fullstack Developer who has experience collaborating and working in real p
 
 ## Main tools
 
-[![Go, PostgreSQL, Linux, Git, Docker, AWS, TypeScript, React, Express](https://go-skill-icons.vercel.app/api/icons?i=go,linux,git,postgresql,rabbitmq,docker,aws,py,ts,react,express&perline=6)](https://github.com/LelouchFR/skill-icons)
+[![Go, Linux, Git, PostgreSQL, RabbitMQ, Docker, AWS, Python, TypeScript, React, Express](https://go-skill-icons.vercel.app/api/icons?i=go,linux,git,postgresql,rabbitmq,docker,aws,py,ts,react,express&perline=6)](https://github.com/LelouchFR/skill-icons)
+
+- **Languages**: Go, TypeScript, Python
+- **Infrastructure & DevOps**: Linux, Docker, AWS, Git
+- **Data & Messaging**: PostgreSQL, RabbitMQ
+- **Frameworks**: React, Express
